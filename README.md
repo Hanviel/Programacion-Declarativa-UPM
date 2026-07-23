@@ -24,7 +24,7 @@ Las prácticas han sido desarrolladas en el lenguaje **Ciao Prolog**, abarcando 
 │   └── code1.pl
 └── Practica2_ISOProlog/
     └── code2.pl
-
+```
 ---
 
 ## 📋 Contenido de las Prácticas
