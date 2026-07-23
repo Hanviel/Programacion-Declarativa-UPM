@@ -61,3 +61,6 @@ Las prácticas han sido desarrolladas en el lenguaje **Ciao Prolog**, abarcando 
 2. Inicia el entorno desde la consola dentro de la carpeta correspondiente:
    ```bash
    ciao
+3. Carga el archivo `.pl` correspondiente:
+   ```prolog
+   ?- use_module('code1.pl'). % o code2.pl
